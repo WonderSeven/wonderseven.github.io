@@ -71,8 +71,8 @@ awards:
 
 service:
   - name: Area chair
-    data: ICLR
+    data: ICML, ICLR
   - name: Conference reviewer
-    data: ICML, NeurIPS, AISTATS, AAAI, KDD, CVPR, ICCV, WACV
+    data: NeurIPS, AISTATS, AAAI, KDD, CVPR, ICCV, WACV
   - name: Journal reviewer
     data: TPAMI, TCSVT, TIT, TMLR
